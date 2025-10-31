@@ -5,6 +5,10 @@
 /.pnp
 .pnp.js
 
+# Yarn unplugged (native modules)
+.yarn/unplugged
+.yarn/install-state.gz
+
 # Compiled Sanity Studio
 /dist
 

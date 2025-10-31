@@ -9,14 +9,14 @@ export const secretTechnicalDocumentType = defineType({
       name: 'title',
       title: 'Title',
       type: 'string',
-      validation: (rule) => rule.required(),
+      validation: (rule: any) => rule.required(),
     }),
     defineField({
       name: 'slug',
       title: 'Slug',
       type: 'slug',
       options: {source: 'title'},
-      validation: (rule) => rule.required(),
+      validation: (rule: any) => rule.required(),
     }),
     defineField({
       name: 'image',
@@ -27,8 +27,7 @@ export const secretTechnicalDocumentType = defineType({
       name: 'markdown',
       title: 'Markdown Body',
       type: 'markdown',
-      validation: (rule) => rule.required(),
+      validation: (rule: any) => rule.required(),
     }),
   ],
 })
-
